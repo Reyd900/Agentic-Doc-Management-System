@@ -1,4 +1,4 @@
-# AI Education Platform - Agentic Document Management System
+# Agentic Document Management System
 
 A universal AI-powered digital education platform API that leverages **Langchain** and **LangGraph** for agentic workflows, **FastAPI** for the REST interface, and **RAG (Retrieval-Augmented Generation)** for intelligent document querying.
 
