@@ -54,36 +54,6 @@ Here is an overview of the project structure:
 
 This system uses **Langchain** and **LangGraph** to orchestrate a multi-agent workflow. The `Supervisor` determines the path based on the user's request type.
 
-### High-Level Flow
-
-```mermaid
-graph TB
-    START[User Request] --> SUPERVISOR[Supervisor Agent]
-    
-    SUPERVISOR --> ROUTE{Route Decision}
-    
-    ROUTE -->|Upload| UPLOAD[Upload Agent]
-    ROUTE -->|Query| SEARCH[Search Agent]
-    
-    UPLOAD --> EXTRACT[Text Extraction Tool]
-    UPLOAD --> CHUNK[Chunking Tool]
-    UPLOAD --> KG[KG Extraction & Visualization]
-    UPLOAD --> EMBED[Embedding Tool]
-    UPLOAD --> STORE[Storage Tool]
-    
-    SEARCH --> VECTOR_SEARCH[Vector Search Tool]
-    SEARCH --> ANSWER[Answer Agent]
-    
-    ANSWER --> LLM[Grok LLM Tool]
-    ANSWER --> RESEARCH[Tavily Research Tool]
-    ANSWER --> CITATION[Citation Agent]
-    
-    CITATION --> FORMAT[Format Response Tool]
-    
-    STORE --> END[Response to User]
-    FORMAT --> END
-
-```
 
 ### 🧠 Agentic Memory
 
